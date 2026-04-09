@@ -105,7 +105,7 @@
   },
   "dependencies": {
     "formiojs": "^3.13.1",
-    "lodash": "^4.17.11",
+    "lodash": "^4.18.1",
     "ngx-bootstrap": "^3.2.0"
   }
 }
